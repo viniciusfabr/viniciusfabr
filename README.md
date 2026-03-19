@@ -72,10 +72,6 @@
 
 ###
 
-<img src="https://raw.githubusercontent.com/viniciusfabr/viniciusfabr/output/snake.svg" alt="Snake animation" />
-
-###
-
 <div align="left">
 </div>
 
