@@ -29,85 +29,47 @@
 
 ###
 
-<p align="left">Olá, eu sou o Vinícius! 👋<br><br>Atualmente, estou unindo minha bagagem sólida no setor automotivo com a paixão por tecnologia. Sou estudante de Análise e Desenvolvimento de Sistemas, focado em construir soluções eficientes e escaláveis.<br><br>🛠️ No que estou trabalhando<br>☕ Java & Spring Boot: Desenvolvendo aplicações robustas de backend.<br>💾 SQL: Modelagem e manipulação de dados.<br>🌐 Web: Aprimorando conhecimentos em HTML e CSS.</p>
+# 👋 Olá, eu sou o Vinicius!
 
-###
+ Graduando em **Análise e Desenvolvimento de Sistemas** e profissional com sólida bagagem prática em resolução de problemas técnicos e operacionais. Atualmente, foco minha transição e desenvolvimento na área de **Análise e Engenharia de Dados**, construindo pipelines de dados end-to-end e soluções analíticas voltadas para a tomada de decisão estratégica.
 
-<h3 align="left">🛠 Linguagens e ferramentas</h3>
+---
 
-###
+## 🎯 Sobre Mim
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-</div>
+* 🎓 **Formação:** Cursando Análise e Desenvolvimento de Sistemas.
+* 🛠️ **Foco Atual:** Modelagem de Dados, ETL/ELT, desenvolvimento de Dashboards e automação de processos.
+* 💡 **Perfil:** Orientado a dados, raciocínio lógico estruturado e foco em traduzir volume bruto de dados em insights de negócio acionáveis.
 
-###
+---
 
-<h3 align="left">🔥 Meu status</h3>
+## 🛠️ Habilidades & Ferramentas
 
-###
+### **Linguagens & Backend**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=3MC&logoColor=white)
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=viniciusfabr&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+### **Banco de Dados & Tratamento**
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
-###
+### **Ferramentas de Desenvolvimento**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 
-<div align="left">
-</div>
+---
 
-###
+## 📊 Projetos em Destaque
 
-<div align="left">
-</div>
+### 📈 [Panorama Executivo de Compras Públicas](https://github.com/viniciusfabr/analise-compras-publicas-sql-excel)
+> Análise end-to-end de mais de **89.000 contratos governamentais** movimentando **R$ 23,59 Bilhões**. 
+* **Stack:** Python (Pandas), MySQL, Excel (Power Query) e Dashboard Executivo.
+* **Destaques:** Limpeza automatizada de dados, modelagem relacional via queries SQL para agregações complexas e painel visual dinâmico focado em KPIs de faturamento e volume por órgão/fornecedor.
 
-###
+---
 
-<div align="left">
-</div>
+## 📬 Vamos nos conectar?
 
-###
-
-<div align="left">
-</div>
-
-###
-
-<div align="left">
-</div>
-
-###
-
-<div align="left">
-</div>
-
-###
-
-<div align="left">
-</div>
-
-###
-
-<div align="left">
-</div>
-
-###
-
-<div align="left">
-</div>
-
-###
-
-<div align="left">
-</div>
-
-###
-
-<div align="left">
-</div>
-
-###
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-lemos-fabre-534068188/)
